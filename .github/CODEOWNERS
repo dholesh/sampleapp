@@ -1,0 +1,20 @@
+# This file defines the code owners for different parts of the codebase
+# When a pull request is opened, the specified users/teams will be automatically
+# requested for review
+
+# Backend API code
+/api/** @backend-team
+
+# Frontend code (if applicable)
+/src/** @frontend-team
+
+# Documentation
+/docs/** @docs-team
+README.md @docs-team
+
+# Configuration files
+*.config.js @devops-team
+Dockerfile* @devops-team
+
+# Global owners (fallback for any files not covered above)
+* @maintainers
